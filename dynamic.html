@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Make it dynamic — CloudiSchool</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<main class="section" style="max-width:720px">
+  <h1>Do you want to make this DYNAMIC?</h1>
+  <p class="card" style="padding:16px;margin:16px 0">Right now, everything you see lives only in this browser's localStorage. Clear the browser data and it is gone; two users on two computers see completely different data.</p>
+  <h2>What a dynamic version means</h2>
+  <ul style="margin:16px 0;padding-left:20px;line-height:2">
+    <li>A Python (Flask) server with a PostgreSQL database — one source of truth for everyone.</li>
+    <li>Real user accounts with hashed passwords and roles (admin, teacher, student, parent).</li>
+    <li>Every screen reads and writes through an API instead of localStorage.</li>
+    <li>Multi-user: parents see only their children, teachers only their classes.</li>
+    <li>A live server URL so the school works from anywhere.</li>
+  </ul>
+  <h2>Upgrade steps</h2>
+  <ol style="margin:16px 0;padding-left:20px;line-height:2">
+    <li>Design the PostgreSQL schema (students, users, fees, exams and so on).</li>
+    <li>Build a Flask app with login sessions and REST endpoints.</li>
+    <li>Replace the functions in js/data.js with fetch() calls to those endpoints.</li>
+    <li>Host the server and point the domain at it.</li>
+  </ol>
+  <a class="btn" href="dashboard.html">Back to dashboard</a>
+</main>
+</body>
+</html>

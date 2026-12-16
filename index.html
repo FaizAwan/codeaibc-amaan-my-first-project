@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CloudiSchool — School Management System</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="inner">
+    <a class="brand" href="index.html">CloudiSchool</a>
+    <button id="navToggle" aria-label="Menu" aria-expanded="false">Menu</button>
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="pricing.html">Pricing</a>
+      <a href="login.html">Log in</a>
+      <a href="signup.html" class="cta">Sign up</a>
+      <a href="dashboard.html">Demo dashboard</a>
+    </nav>
+  </div>
+</header>
+<main>
+  <section class="hero">
+    <h1>Run your whole school from one calm place</h1>
+    <p>Admissions, attendance, fees, exams and payroll for every branch, with numbers you can trust.</p>
+    <a class="btn" href="signup.html">Start the demo</a>
+    <a class="btn ghost" href="dashboard.html" style="margin-left:8px">Open dashboard</a>
+  </section>
+  <section class="section" id="about">
+    <h2>About</h2>
+    <div class="card"><p>CloudiSchool is a school management system for administrators, teachers, students and parents. This public site is a working demo: the full application stores its data in your browser only.</p></div>
+  </section>
+  <section class="section" id="features">
+    <h2>Features</h2>
+    <div class="grid">
+      <div class="card"><h3>Students and parents</h3><p>Profiles, guardians and admissions in one register.</p></div>
+      <div class="card"><h3>Attendance</h3><p>Daily marks for students and staff with live percentages.</p></div>
+      <div class="card"><h3>Fees</h3><p>Structures, challans and payments with correct totals.</p></div>
+      <div class="card"><h3>Exams and results</h3><p>Marks entry and result cards per subject.</p></div>
+      <div class="card"><h3>Payroll and expenses</h3><p>Finance records that can be cancelled, never erased.</p></div>
+      <div class="card"><h3>Multi-branch SaaS</h3><p>Tenants, plans and subscriptions for software providers.</p></div>
+    </div>
+  </section>
+  <section class="section" id="services">
+    <h2>Services</h2>
+    <div class="grid">
+      <div class="card"><h3>Setup and data import</h3><p>We import your existing student list when you upgrade to the hosted version.</p></div>
+      <div class="card"><h3>Training</h3><p>Onboarding sessions for admin and teaching staff.</p></div>
+      <div class="card"><h3>Support</h3><p>Email support on every plan.</p></div>
+    </div>
+  </section>
+  <section class="section" id="contact">
+    <h2>Contact us</h2>
+    <div class="card">
+      <form id="contactForm">
+        <div class="field"><label for="c-name">Name</label><input id="c-name" required></div>
+        <div class="field"><label for="c-email">Email</label><input id="c-email" type="email" required></div>
+        <div class="field"><label for="c-subject">Subject</label><input id="c-subject" required></div>
+        <div class="field"><label for="c-msg">Message</label><textarea id="c-msg" rows="4" required></textarea></div>
+        <button class="btn" type="submit">Send message</button>
+      </form>
+    </div>
+  </section>
+</main>
+<script src="js/data.js"></script>
+<script src="js/contact.js"></script>
+<script>
+document.getElementById('navToggle').onclick = function(){
+  var n = document.getElementById('nav');
+  n.classList.toggle('open');
+  this.setAttribute('aria-expanded', n.classList.contains('open'));
+};
+</script>
+</body>
+</html>
